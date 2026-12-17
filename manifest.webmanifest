@@ -1,0 +1,14 @@
+{
+  "name": "医考冲刺 · 医学期末题库",
+  "short_name": "医考题库",
+  "description": "医学期末复习刷题应用：395 道题 · 7 个科目 · 离线可用",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3efe7",
+  "theme_color": "#0d7a6f",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
